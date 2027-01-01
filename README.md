@@ -1,6 +1,6 @@
 # [Pixel Pro Bootstrap UI Kit](https://demo.themesberg.com/pixel-pro/)
 
-![alt text](https://themesberg.s3.us-east-2.amazonaws.com/public/products/pixel-pro/pixel-pro-preview.jpg "Pixel Pro Bootstrap UI Kit")
+![alt text](./.github/readme/pixel-pro-preview.jpg "Pixel Pro Bootstrap UI Kit")
 
 Pixel is a accessibility oriented, fully responsive, modern User Interface Kit that will help you build creative and professional websites. Use our components and sections, switch some Sass variables to build and arrange pages to best suit your needs.
 
@@ -116,7 +116,7 @@ Pixel Pro UI Kit
 
 At present, we officially aim to support the last two versions of the following browsers:
 
-<img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/chrome.png" width="64" height="64"> <img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/firefox.png" width="64" height="64"> <img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/edge.png" width="64" height="64"> <img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/safari.png" width="64" height="64"> <img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/opera.png" width="64" height="64">
+<img src="./.github/readme/browsers/chrome.png" width="64" height="64"> <img src="./.github/readme/browsers/firefox.png" width="64" height="64"> <img src="./.github/readme/browsers/edge.png" width="64" height="64"> <img src="./.github/readme/browsers/safari.png" width="64" height="64"> <img src="./.github/readme/browsers/opera.png" width="64" height="64">
 
 ## Resources
 - Demo: <https://demo.themesberg.com/pixel-pro/index.html>
